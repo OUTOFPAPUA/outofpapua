@@ -6,6 +6,7 @@
   import SaveRestore from '$components/SetMap/SaveRestore.svelte';
   import Section from '$components/SetMap/Section.svelte';
   import Settings from '$components/SetMap/Settings.svelte';
+  import baseMaps from '$lib/basemaps.json';
   import { fade } from 'svelte/transition';
   import { getContext } from 'svelte';
   import { pageLoading } from '$lib/stores';
@@ -20,6 +21,9 @@
   export let selection = null;
 
   export let { baseMap } = $preferences;
+  if (!(baseMap in baseMaps)) {
+    baseMap = 'esri-gray-canvas';
+  }
   export let view = null;
   export let markerType = 'point-label';
   export let showLanguage = false;

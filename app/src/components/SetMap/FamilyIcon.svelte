@@ -16,7 +16,7 @@
     searchable={false}
     renderer={(item) => `<svg viewBox="0 0 16 16"><use href="/icons.svg#${item.value}" /></svg>`}
     bind:value={family.shape}
-    on:change={updateFamily(family.id)}
+    on:change={() => updateFamily(family.id)}
   />
 </div>
 

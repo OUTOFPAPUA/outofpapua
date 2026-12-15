@@ -3,12 +3,16 @@
   import Leaflet from '$components/LanguageMap/Leaflet.svelte';
   import Section from '$components/LanguageMap/Section.svelte';
   import Settings from '$components/LanguageMap/Settings.svelte';
+  import baseMaps from '$lib/basemaps.json';
   import { getContext } from 'svelte';
   import { parseLanguageLocation, sortFunction } from '$lib/util';
   const preferences = getContext('preferences');
 
   export let languages = null;
   export let { baseMap } = $preferences;
+  if (!(baseMap in baseMaps)) {
+    baseMap = 'esri-gray-canvas';
+  }
   export let showLanguageNames = true;
   export let lineLength = 3;
 
