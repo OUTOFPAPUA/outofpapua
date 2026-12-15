@@ -1,7 +1,10 @@
 <script>
+  import 'leaflet.fullscreen';
   import 'leaflet.fullscreen/Control.FullScreen.css';
   import 'leaflet/dist/leaflet.css';
+  import L from 'leaflet';
   import baseMaps from '$lib/basemaps.json';
+  import tooltipLayout from '$lib/tooltip_layout';
   import { escapeHtml as escape } from '$lib/util';
   import { getBounds } from '$lib/leaflet';
   import { maxZoom } from '$lib/preferences';
@@ -14,8 +17,6 @@
   export let showLanguageNames;
   export let lineLength;
 
-  let L;
-  let tooltipLayout;
   let map;
   let layer;
 
@@ -28,11 +29,7 @@
 
   $: updateMarkers(showLanguageNames);
 
-  onMount(async () => {
-    L = await import('leaflet');
-    tooltipLayout = await import('leaflet-tooltip-layout');
-    await import('leaflet.fullscreen');
-
+  onMount(() => {
     map = L.map('map', {
       fullscreenControl: true,
       maxZoom,
@@ -41,28 +38,28 @@
       zoomSnap: 0.5,
     });
 
-    map.fitBounds(getBounds(languages));
+    if (languages.length) {
+      map.fitBounds(getBounds(languages));
+    }
 
     initializeMap();
   });
 
   onDestroy(() => {
     if (map) {
+      tooltipLayout.destroy();
       map.remove();
-      tooltipLayout.setMarkers([]);
     }
   });
 
   function initializeMap() {
     initializeMarkers();
-    if (showLanguageNames) {
-      tooltipLayout.initialize(map, (ply) => {
-        ply.setStyle({
-          color: '#999',
-          weight: 2,
-        });
+    tooltipLayout.initialize(map, (ply) => {
+      ply.setStyle({
+        color: '#999',
+        weight: 2,
       });
-    }
+    }, { hideOverlapping: true });
   }
 
   function initializeMarkers() {
@@ -78,7 +75,11 @@
   function updateMarkers() {
     if (map) {
       initializeMarkers();
-      tooltipLayout.redrawLines();
+      if (showLanguageNames) {
+        tooltipLayout.redrawLines();
+      } else {
+        tooltipLayout.removeAllPolyline(map);
+      }
     }
   }
 
@@ -87,6 +88,8 @@
       icon: getIcon(language),
     })
     .addTo(map);
+
+    markerObj.bindPopup(getPopupHtml(language));
 
     if (showLanguageNames) {
       markerObj.bindTooltip(getMarkerHtml(language), { className: 'marker-small' });
@@ -126,6 +129,12 @@
 
   function getMarkerHtml(language) {
     return escape(language.name);
+  }
+
+  function getPopupHtml(language) {
+    const familyName = families[language.ancestor_id]?.name;
+    const link = `<a href="/languages/${language.id}">${escape(language.name)}</a>`;
+    return familyName ? `${link}<br><small>${escape(familyName)}</small>` : link;
   }
 </script>
 
