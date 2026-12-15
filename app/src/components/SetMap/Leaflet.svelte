@@ -48,9 +48,10 @@
   let layer;
 
   $: if (map && baseMap) {
+    const selectedBaseMap = baseMaps[baseMap] ?? baseMaps['esri-gray-canvas'];
     layer?.remove();
-    layer = L.tileLayer(baseMaps[baseMap].url, {
-      attribution: baseMaps[baseMap].attribution,
+    layer = L.tileLayer(selectedBaseMap.url, {
+      attribution: selectedBaseMap.attribution,
     }).addTo(map);
   }
 

@@ -1,5 +1,5 @@
 export const defaultPreferences = {
-  baseMap: 'cartodb-positron',
+  baseMap: 'esri-gray-canvas',
   showGlossLang: true,
   listPageSize: 50,
   tablePageSize: 100,
@@ -20,7 +20,7 @@ export const schema = {
     baseMap: {
       description: 'last used base map',
       type: 'string',
-      enum: ['cartodb-positron', 'esri-gray-canvas', 'esri-shaded-relief'],
+      enum: ['esri-gray-canvas', 'esri-shaded-relief', 'esri-topo'],
     },
     showGlossLang: {
       description: 'whether to show the gloss language in the interface',
