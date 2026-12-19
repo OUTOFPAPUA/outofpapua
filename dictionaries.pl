@@ -6311,7 +6311,7 @@ our $dict = {
       [2, 'gloss', 'eng'],
     ],
   },
-  'Listner-Turner & Clark (1931a)' => {
+  'Lister-Turner & Clark (1931a)' => {
     lang_target => 'Motu',
     path => 'Lister-TurnerClark1931_Motu.xlsx',
     parser => 'Spreadsheet',
@@ -6335,7 +6335,7 @@ our $dict = {
     strip => 'to',
     mode => 'sense_per_row',
   },
-  'Listner-Turner & Clark (1931b)' => {
+  'Lister-Turner & Clark (1931b)' => {
     lang_target => 'Motu Gabagaba',
     path => 'Lister-TurnerClark1931_Motu.xlsx',
     parser => 'Spreadsheet',
@@ -18303,6 +18303,19 @@ our $dict = {
   },
   'Watuseke (1981)' => {
     lang_target => 'Manado Malay',
+    path => 'Watuseke_1981_ManadoMalay.xlsx',
+    parser => 'Spreadsheet',
+    columns => [
+      [0, 'headword'],
+      [2, 'gloss', 'nld'],
+      [3, 'gloss', 'eng'],
+      [1, 'et'],
+      [4, 'nt'],
+    ],
+    strip => 'to',
+  },
+  'Wellfelt (2026a)' => {
+    lang_target => 'Maybrat Aymaru',
     path => 'Watuseke_1981_ManadoMalay.xlsx',
     parser => 'Spreadsheet',
     columns => [
