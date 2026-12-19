@@ -1653,6 +1653,17 @@ our $dict = {
       [4, 'va'],
     ],
   },
+  'Choi (2015)' => {
+    lang_target => 'ran',
+    path => 'Southern_New_Guinea.xlsx',
+    parser => 'Spreadsheet',
+    sheet => '#3-Riantana-(Choi 2015)', 
+    columns => [
+      [0, 'headword'],
+      [1, 'ph'],
+      [2, 'gloss', 'eng'],
+    ],
+  },
   'Christensen (nd)' => {
     lang_target => 'Meher',
     path => 'Christensen_nd_Kisar.txt',
@@ -3447,11 +3458,22 @@ our $dict = {
     strip => 'to',
     mode => 'sense_per_row',
   },
-  'Evans (2016)' => {
+  'Evans (2016a)' => {
     lang_target => 'Namo',
     path => 'Southern_New_Guinea.xlsx',
     parser => 'Spreadsheet',
     sheet => 'Namo-Evans', 
+    columns => [
+      [0, 'headword'],
+      [1, 'ph'],
+      [2, 'gloss', 'eng'],
+    ],
+  },
+  'Evans (2016b)' => {
+    lang_target => 'Len (PNG)',
+    path => 'Southern_New_Guinea.xlsx',
+    parser => 'Spreadsheet',
+    sheet => '#3-Len-(Evans 2016b)', 
     columns => [
       [0, 'headword'],
       [1, 'ph'],
@@ -3766,6 +3788,17 @@ our $dict = {
     parser => 'Marker',
     lang_national => 'ind',
     lang_regional => 'pmy',
+  },
+  'Fleischmann & Turpeinen (1976)' => {
+    lang_target => 'gdr',
+    path => 'Southern_New_Guinea.xlsx',
+    parser => 'Spreadsheet',
+    sheet => '#3-Wipi-(Fleischmann & Turpeinen 1976)', 
+    columns => [
+      [0, 'headword'],
+      [1, 'ph'],
+      [2, 'gloss', 'eng'],
+    ],
   },
   'Fokayaa et al. (2014a)' => {
     lang_target => 'Koloncucu',
@@ -5281,6 +5314,94 @@ our $dict = {
     ],
     mode => 'sense_per_row',
     split => ';',
+  },
+  'Jore & Alemán (2002a)' => {
+    lang_target => 'mcc',
+    path => 'Southern_New_Guinea.xlsx',
+    parser => 'Spreadsheet',
+    sheet => '#3-Bitur(Tewara)-(Jore & Alemán 2002a)', 
+    columns => [
+      [0, 'headword'],
+      [1, 'ph'],
+      [2, 'gloss', 'eng'],
+    ],
+  },
+  'Jore & Alemán (2002b)' => {
+    lang_target => 'Giribam',
+    path => 'Southern_New_Guinea.xlsx',
+    parser => 'Spreadsheet',
+    sheet => '#3-Giribam-(Jore & Alemán 2002b)', 
+    columns => [
+      [0, 'headword'],
+      [1, 'ph'],
+      [2, 'gloss', 'eng'],
+    ],
+  },
+  'Jore & Alemán (2002c)' => {
+    lang_target => 'aub',
+    path => 'Southern_New_Guinea.xlsx',
+    parser => 'Spreadsheet',
+    sheet => '#3-Makayam (Aduru)-(Jore & Alemán 2002c)', 
+    columns => [
+      [0, 'headword'],
+      [1, 'ph'],
+      [2, 'gloss', 'eng'],
+    ],
+  },
+  'Jore & Alemán (200d)' => {
+    lang_target => 'wei',
+    path => 'Southern_New_Guinea.xlsx',
+    parser => 'Spreadsheet',
+    sheet => '#3-Were-(Jore & Alemán 2002d)', 
+    columns => [
+      [0, 'headword'],
+      [1, 'ph'],
+      [2, 'gloss', 'eng'],
+    ],
+  },
+  'Jore & Alemán (2002e)' => {
+    lang_target => 'bmz',
+    path => 'Southern_New_Guinea.xlsx',
+    parser => 'Spreadsheet',
+    sheet => '#3-Baramu-(Jore & Alemán 2002e)', 
+    columns => [
+      [0, 'headword'],
+      [1, 'ph'],
+      [2, 'gloss', 'eng'],
+    ],
+  },
+  'Jore & Alemán (2002f)' => {
+    lang_target => 'aob',
+    path => 'Southern_New_Guinea.xlsx',
+    parser => 'Spreadsheet',
+    sheet => '#3-Abom-(Jore & Alemán 2002f)', 
+    columns => [
+      [0, 'headword'],
+      [1, 'ph'],
+      [2, 'gloss', 'eng'],
+    ],
+  },
+  'Jore & Alemán (2002g)' => {
+    lang_target => 'Ende (PNG)',
+    path => 'Southern_New_Guinea.xlsx',
+    parser => 'Spreadsheet',
+    sheet => '#3-Ende(PNG)-(Jore & Alemán 2002g)', 
+    columns => [
+      [0, 'headword'],
+      [1, 'ph'],
+      [2, 'gloss', 'eng'],
+    ],
+  },
+  'Jore & Alemán (2002h)' => {
+    lang_target => 'Täme',
+    path => 'Southern_New_Guinea.xlsx',
+    parser => 'Spreadsheet',
+    sheet => '#3-Täme-(Jore & Alemán 2002h)', 
+    columns => [
+      [0, 'headword'],
+      [1, 'ph'],
+      [2, 'gloss', 'eng'],
+    ],
   },
   'Josefsson (2025a)' => {
     lang_target => 'Proto-Oriomo',
@@ -9785,6 +9906,17 @@ our $dict = {
     ],
     split => ',;',
     headword_preprocess => ignore_if_only_char('?'),
+  },
+  'Reesink (1976a)' => {
+    lang_target => 'aac',
+    path => 'Southern_New_Guinea.xlsx',
+    parser => 'Spreadsheet',
+    sheet => '#3-Ari-(Reesink 1976)', 
+    columns => [
+      [0, 'headword'],
+      [1, 'ph'],
+      [2, 'gloss', 'eng'],
+    ],
   },
   'Reesink (2002a)' => {
     lang_target => 'Mansim',
@@ -17130,6 +17262,17 @@ our $dict = {
     columns => [
       [6, 'headword'],
       [0, 'gloss', 'eng'],
+    ],
+  },
+  'Voorhoeve (1970d)' => {
+    lang_target => 'ggw',
+    path => 'Southern_New_Guinea.xlsx',
+    parser => 'Spreadsheet',
+    sheet => '#3-Gogodala-(Voorhoeve 1970)', 
+    columns => [
+      [0, 'headword'],
+      [1, 'ph'],
+      [2, 'gloss', 'eng'],
     ],
   },
   'Voorhoeve (1975a)' => {
