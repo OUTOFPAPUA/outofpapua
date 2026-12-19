@@ -18318,14 +18318,25 @@ our $dict = {
     lang_target => 'Maybrat Ayamaru',
     path => 'Wellfelt_2026_MaybratAyamaru.xlsx',
     parser => 'Spreadsheet',
-    sheet => 'Ayamaru 1'
+    sheet => 'Ayamaru 1',
     columns => [
       [2, 'headword'],
       [0, 'gloss', 'eng'],
       [1, 'gloss', 'ind'],
       [[3 .. 4], 'example', ['ind']],
     ],
-    strip => 'to',
+  },
+  'Wellfelt (2026b)' => {
+    lang_target => 'Maybrat Ayamaru',
+    path => 'Wellfelt_2026_MaybratAyamaru.xlsx',
+    parser => 'Spreadsheet',
+    sheet => 'Ayamaru 2',
+    columns => [
+      [2, 'headword'],
+      [0, 'gloss', 'eng'],
+      [1, 'gloss', 'ind'],
+      [[3 .. 4], 'example', ['ind']],
+    ],
   },
   'Westrum et al. (1986)' => {
     lang_target => 'bkl',
