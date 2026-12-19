@@ -2778,6 +2778,17 @@ our $dict = {
     ],
     strip => 'to',
   },
+  'Drabbe (1932c)' => { ########
+    lang_target => 'kig',
+    path => 'Drabbe_1949_Kolopom.xlsx',
+    parser => 'Spreadsheet',
+    columns => [
+      [2, 'headword'],
+      [1, 'gloss', 'eng'],
+      [0, 'gloss', 'ind'],
+      [5, 'page_num'],
+    ],
+  },
   'Drabbe (1949a)' => {
     lang_target => 'kig',
     path => 'Drabbe_1949_Kolopom.xlsx',
@@ -5348,7 +5359,7 @@ our $dict = {
       [2, 'gloss', 'eng'],
     ],
   },
-  'Jore & Alemán (200d)' => {
+  'Jore & Alemán (2002d)' => {
     lang_target => 'wei',
     path => 'Southern_New_Guinea.xlsx',
     parser => 'Spreadsheet',
@@ -16877,7 +16888,7 @@ our $dict = {
       [4, 'page_num'],
     ],
   },
-  'Velasquez Perez (2026)' => {
+  'Velásquez Pérez (2026)' => {
     lang_target => 'prm',
     path => 'VelasquezPerez_2026_Kibiri.xlsx',
     parser => 'Spreadsheet',
