@@ -17325,6 +17325,94 @@ our $dict = {
       [[14 .. 15], 'example', ['eng']], #6
     ],
   },
+  'Voorhoeve (nd f)' => {
+    lang_target => 'Irarutu Fruata',
+    path => 'Voorhoeve_nd_Irarutu.xlsx',
+    parser => 'Spreadsheet',
+    columns => [
+      [2, 'headword'],
+      [1, 'gloss', 'eng'],
+      [2, 'gloss', 'ind'],
+      [10, 'et'],
+    ],
+  },
+  'Voorhoeve (nd g)' => {
+    lang_target => 'Irarutu Fruata',
+    path => 'Voorhoeve_nd_Irarutu.xlsx',
+    parser => 'Spreadsheet',
+    columns => [
+      [3, 'headword'],
+      [1, 'gloss', 'eng'],
+      [2, 'gloss', 'ind'],
+      [10, 'et'],
+    ],
+  },
+  'Voorhoeve (nd h)' => {
+    lang_target => 'Irarutu Fruata',
+    path => 'Voorhoeve_nd_Irarutu.xlsx',
+    parser => 'Spreadsheet',
+    columns => [
+      [4, 'headword'],
+      [1, 'gloss', 'eng'],
+      [2, 'gloss', 'ind'],
+      [10, 'et'],
+    ],
+  },
+  'Voorhoeve (nd i)' => {
+    lang_target => 'Irarutu Kasuri',
+    path => 'Voorhoeve_nd_Irarutu.xlsx',
+    parser => 'Spreadsheet',
+    columns => [
+      [5, 'headword'],
+      [1, 'gloss', 'eng'],
+      [2, 'gloss', 'ind'],
+      [10, 'et'],
+    ],
+  },
+  'Voorhoeve (nd j)' => {
+    lang_target => 'Irarutu Arguni',
+    path => 'Voorhoeve_nd_Irarutu.xlsx',
+    parser => 'Spreadsheet',
+    columns => [
+      [6, 'headword'],
+      [1, 'gloss', 'eng'],
+      [2, 'gloss', 'ind'],
+      [10, 'et'],
+    ],
+  },
+  'Voorhoeve (nd k)' => {
+    lang_target => 'Irarutu Arguni',
+    path => 'Voorhoeve_nd_Irarutu.xlsx',
+    parser => 'Spreadsheet',
+    columns => [
+      [7, 'headword'],
+      [1, 'gloss', 'eng'],
+      [2, 'gloss', 'ind'],
+      [10, 'et'],
+    ],
+  },
+  'Voorhoeve (nd l)' => {
+    lang_target => 'Irarutu North Arguni',
+    path => 'Voorhoeve_nd_Irarutu.xlsx',
+    parser => 'Spreadsheet',
+    columns => [
+      [8, 'headword'],
+      [1, 'gloss', 'eng'],
+      [2, 'gloss', 'ind'],
+      [10, 'et'],
+    ],
+  },
+  'Voorhoeve (nd m)' => {
+    lang_target => 'Irarutu Kaitero/Babo',
+    path => 'Voorhoeve_nd_Irarutu.xlsx',
+    parser => 'Spreadsheet',
+    columns => [
+      [9, 'headword'],
+      [1, 'gloss', 'eng'],
+      [2, 'gloss', 'ind'],
+      [10, 'et'],
+    ],
+  },
   'Voorhoeve (1970a)' => {
     lang_target => 'Demoi',
     path => 'Voorhoeve_1970_Demoi-Sentani-Demta.xlsx',
