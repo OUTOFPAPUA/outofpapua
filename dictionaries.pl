@@ -533,7 +533,6 @@ our $dict = {
     lang_target => 'xxk',
     path => 'Baird_2002_Keo.xlsx',
     parser => 'Spreadsheet',
-    sheet => 'Klon',
     columns => [
       [0, 'headword'],
       [2, 'gloss', 'ind'],
