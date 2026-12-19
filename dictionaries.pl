@@ -529,6 +529,20 @@ our $dict = {
       [3, 'page_num'],
     ],
   },
+  'Baird (2002)' => {
+    lang_target => 'xxk',
+    path => 'Baird_2002_Keo.xlsx',
+    parser => 'Spreadsheet',
+    sheet => 'Klon',
+    columns => [
+      [0, 'headword'],
+      [2, 'gloss', 'ind'],
+      [3, 'gloss', 'eng'],
+      [1, 'va'],
+      [4, 'page_num'],
+    ],
+    strip => 'to',
+  },
   'Baird (2003)' => {
     lang_target => 'Kafoa',
     path => 'Baird_2003_Kafoa.txt',
@@ -2778,15 +2792,27 @@ our $dict = {
     ],
     strip => 'to',
   },
-  'Drabbe (1932c)' => { ########
-    lang_target => 'kig',
-    path => 'Drabbe_1949_Kolopom.xlsx',
+  'Drabbe (1932c)' => { 
+    lang_target => 'Selaru',
+    path => 'Drabbe_1932_Selaru.xlsx',
     parser => 'Spreadsheet',
     columns => [
-      [2, 'headword'],
-      [1, 'gloss', 'eng'],
-      [0, 'gloss', 'ind'],
-      [5, 'page_num'],
+      [1, 'subentry'],
+      [0, 'headword'],
+      [2, 'mr'],
+      [3, 'cf'],
+      [4, 'ps'],
+      [5, 'gloss', 'nld']
+      [6, 'gloss', 'eng'],
+      [7, 'gloss', 'ind'],
+      [8, 'nt'],
+      [[9 .. 10], 'example', ['nld']], #1
+      [[11 .. 12], 'example', ['nld']], #2
+      [[13 .. 14], 'example', ['nld']], #3
+      [[15 .. 16], 'example', ['nld']], #4
+      [[17 .. 18], 'example', ['nld']], #5
+      [[19 .. 20], 'example', ['nld']], #6
+      [21, 'page_num'],
     ],
   },
   'Drabbe (1949a)' => {
