@@ -4131,7 +4131,7 @@ our $dict = {
     split => ',/',
     strip => 'to',
   },
-  'Gasser (2016g)' => {
+  'Gasser (2011)' => {
     lang_target => 'Kuri',
     path => 'Gasser_2016_Kuri.xlsx',
     parser => 'Spreadsheet',
