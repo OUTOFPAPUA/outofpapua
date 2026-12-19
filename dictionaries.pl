@@ -17062,7 +17062,7 @@ our $dict = {
   },
   'Voorhoeve (nd d)' => {
     lang_target => 'psa',
-    path => 'Voorhoeve_nd_PisaKeru',
+    path => 'Voorhoeve_nd_PisaKeru.xlsx',
     parser => 'Spreadsheet',
     columns => [
       [2, 'headword'],
