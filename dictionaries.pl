@@ -16730,6 +16730,19 @@ our $dict = {
       [4, 'page_num'],
     ],
   },
+  'Velasquez Perez (2026)' => {
+    lang_target => 'prm',
+    path => 'VelasquezPerez_2026_Kibiri.xlsx',
+    parser => 'Spreadsheet',
+    columns => [
+      [0, 'headword'],
+      [1, 'ph'],
+      [2, 'gloss', 'eng'],
+      [3, 'gloss', 'hmo'],
+      [4, 'np'],
+    ],
+    strip => 'to',
+  },
   'Veloso (2016a)' => {
     lang_target => 'Naueti Uatolari',
     path => 'Veloso_2016_Naueti_Uatolari.txt',
