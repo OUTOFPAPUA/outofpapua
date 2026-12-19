@@ -17073,6 +17073,23 @@ our $dict = {
       [[6 .. 7], 'example', ['eng']],
     ],
   },
+  'Voorhoeve (nd e)' => {
+    lang_target => 'aax',
+    path => 'Voohoeve_nd_MandoboAtasKwem.xlsx',
+    parser => 'Spreadsheet',
+    columns => [
+      [2, 'headword'],
+      [0, 'gloss', 'eng'],
+      [1, 'ps'],
+      [3, 'nt'],
+      [[4 .. 5], 'example', ['eng']], #1
+      [[6 .. 7], 'example', ['eng']], #2
+      [[8 .. 9], 'example', ['eng']], #3
+      [[10 .. 11], 'example', ['eng']], #4
+      [[12 .. 13], 'example', ['eng']], #5
+      [[14 .. 15], 'example', ['eng']], #6
+    ],
+  },
   'Voorhoeve (1970a)' => {
     lang_target => 'Demoi',
     path => 'Voorhoeve_1970_Demoi-Sentani-Demta.xlsx',
