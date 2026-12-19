@@ -17073,6 +17073,35 @@ our $dict = {
       [[6 .. 7], 'example', ['eng']],
     ],
   },
+  'Voorhoeve (1970a)' => {
+    lang_target => 'Demoi',
+    path => 'Voorhoeve_1970_Demoi-Sentani-Demta.xlsx',
+    parser => 'Spreadsheet',
+    columns => [
+      [1, 'headword'],
+      [0, 'gloss', 'eng'],
+      [2, 'nt'],
+      [[3 .. 4], 'example', ['eng']],
+    ],
+  },
+  'Voorhoeve (1970b)' => {
+    lang_target => 'Sentani',
+    path => 'Voorhoeve_1970_Demoi-Sentani-Demta.xlsx',
+    parser => 'Spreadsheet',
+    columns => [
+      [5, 'headword'],
+      [0, 'gloss', 'eng'],
+    ],
+  },
+  'Voorhoeve (1970c)' => {
+    lang_target => 'dmy',
+    path => 'Voorhoeve_1970_Demoi-Sentani-Demta.xlsx',
+    parser => 'Spreadsheet',
+    columns => [
+      [6, 'headword'],
+      [0, 'gloss', 'eng'],
+    ],
+  },
   'Voorhoeve (1975a)' => {
     lang_target => 'yva',
     path => 'spreadsheets/7-Yawa small word list Anceaux.xlsx',
