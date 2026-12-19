@@ -18315,15 +18315,15 @@ our $dict = {
     strip => 'to',
   },
   'Wellfelt (2026a)' => {
-    lang_target => 'Maybrat Aymaru',
-    path => 'Watuseke_1981_ManadoMalay.xlsx',
+    lang_target => 'Maybrat Ayamaru',
+    path => 'Wellfelt_2026_MaybratAyamaru.xlsx',
     parser => 'Spreadsheet',
+    sheet => 'Ayamaru 1'
     columns => [
-      [0, 'headword'],
-      [2, 'gloss', 'nld'],
-      [3, 'gloss', 'eng'],
-      [1, 'et'],
-      [4, 'nt'],
+      [2, 'headword'],
+      [0, 'gloss', 'eng'],
+      [1, 'gloss', 'ind'],
+      [[3 .. 4], 'example', ['ind']],
     ],
     strip => 'to',
   },
