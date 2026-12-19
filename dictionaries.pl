@@ -17060,6 +17060,19 @@ our $dict = {
     mode => 'sense_per_row',
     strip => 'to',
   },
+  'Voorhoeve (nd d)' => {
+    lang_target => 'psa',
+    path => 'Voorhoeve_nd_PisaKeru',
+    parser => 'Spreadsheet',
+    columns => [
+      [2, 'headword'],
+      [0, 'gloss', 'eng'],
+      [1, 'ps'],
+      [3, 'nt'],
+      [[4 .. 5], 'example', ['eng']],
+      [[6 .. 7], 'example', ['eng']],
+    ],
+  },
   'Voorhoeve (1975a)' => {
     lang_target => 'yva',
     path => 'spreadsheets/7-Yawa small word list Anceaux.xlsx',
