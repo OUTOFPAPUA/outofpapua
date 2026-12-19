@@ -3793,7 +3793,7 @@ our $dict = {
     lang_target => 'gdr',
     path => 'Southern_New_Guinea.xlsx',
     parser => 'Spreadsheet',
-    sheet => '#3-Wipi-(Fleischmann & Turpeinen 1976)', 
+    sheet => '#3-WipiFleischmannTurpeinen1976', 
     columns => [
       [0, 'headword'],
       [1, 'ph'],
@@ -5319,7 +5319,7 @@ our $dict = {
     lang_target => 'mcc',
     path => 'Southern_New_Guinea.xlsx',
     parser => 'Spreadsheet',
-    sheet => '#3-Bitur(Tewara)-(Jore - Alemán 2002a)', 
+    sheet => '#3-Bitur-(JoreAlemán2002a)', 
     columns => [
       [0, 'headword'],
       [1, 'ph'],
@@ -5330,7 +5330,7 @@ our $dict = {
     lang_target => 'Giribam',
     path => 'Southern_New_Guinea.xlsx',
     parser => 'Spreadsheet',
-    sheet => '#3-Giribam-(Jore - Alemán 2002b)', 
+    sheet => '#3-Giribam-(JoreAlemán2002b)', 
     columns => [
       [0, 'headword'],
       [1, 'ph'],
@@ -5341,7 +5341,7 @@ our $dict = {
     lang_target => 'aub',
     path => 'Southern_New_Guinea.xlsx',
     parser => 'Spreadsheet',
-    sheet => '#3-Makayam (Aduru)-(Jore - Alemán 2002c)', 
+    sheet => '#3-Makayam-(JoreAlemán2002c)', 
     columns => [
       [0, 'headword'],
       [1, 'ph'],
@@ -5352,7 +5352,7 @@ our $dict = {
     lang_target => 'wei',
     path => 'Southern_New_Guinea.xlsx',
     parser => 'Spreadsheet',
-    sheet => '#3-Were-(Jore - Alemán 2002d)', 
+    sheet => '#3-Were-(JoreAlemán2002d)', 
     columns => [
       [0, 'headword'],
       [1, 'ph'],
@@ -5363,7 +5363,7 @@ our $dict = {
     lang_target => 'bmz',
     path => 'Southern_New_Guinea.xlsx',
     parser => 'Spreadsheet',
-    sheet => '#3-Baramu-(Jore - Alemán 2002e)', 
+    sheet => '#3-Baramu-(JoreAlemán2002e)', 
     columns => [
       [0, 'headword'],
       [1, 'ph'],
@@ -5374,7 +5374,7 @@ our $dict = {
     lang_target => 'aob',
     path => 'Southern_New_Guinea.xlsx',
     parser => 'Spreadsheet',
-    sheet => '#3-Abom-(Jore - Alemán 2002f)', 
+    sheet => '#3-Abom-(JoreAlemán2002f)', 
     columns => [
       [0, 'headword'],
       [1, 'ph'],
@@ -5385,7 +5385,7 @@ our $dict = {
     lang_target => 'Ende (PNG)',
     path => 'Southern_New_Guinea.xlsx',
     parser => 'Spreadsheet',
-    sheet => '#3-Ende(PNG)-(Jore - Alemán 2002g)', 
+    sheet => '#3-Ende(PNG)-(JoreAlemán2002g)', 
     columns => [
       [0, 'headword'],
       [1, 'ph'],
@@ -5396,7 +5396,7 @@ our $dict = {
     lang_target => 'Täme',
     path => 'Southern_New_Guinea.xlsx',
     parser => 'Spreadsheet',
-    sheet => '#3-Täme-(Jore - Alemán 2002h)', 
+    sheet => '#3-Täme-(JoreAlemán2002h)', 
     columns => [
       [0, 'headword'],
       [1, 'ph'],
