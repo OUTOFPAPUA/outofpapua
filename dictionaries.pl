@@ -17530,7 +17530,7 @@ our $dict = {
     split => ';',
     skip_marker => ['hm,', 'cet'],
   },
-  'Voorhoeve (1995)' => {
+  'Voorhoeve (1995a)' => {
     lang_target => 'Irarutu Fruata',
     path => 'IrarutuFruata_Voorhoeve_1995.xlsx',
     parser => 'Spreadsheet',
@@ -17547,6 +17547,26 @@ our $dict = {
     ],
     mode => 'sense_per_row',
     split_headword => ';',
+  },
+  'Voorhoeve (1995b)' => {
+    lang_target => 'Konda',
+    path => 'Voorhoeve_1995_Konda.xlsx',
+    parser => 'Spreadsheet',
+    columns => [
+      [2, 'subentry'],
+      [0, 'headword'],
+      [1, 'ps'],
+      [4, 'gloss', 'eng'],
+      [5, 'gloss', 'nld'],
+      [6, 'gloss', 'ind'],
+      [7, 'nt'],
+      [[8 .. 9], 'example', ['eng']],
+      [[10 .. 11], 'example', ['eng']],
+      [[12 .. 13], 'example', ['eng']],
+      [[14 .. 15], 'example', ['eng']],
+    ],
+    strip => 'to',
+    mode => 'sense_per_row',
   },
   'Voorhoeve & van Fraassen (nd)' => {
     lang_target => 'tft',
