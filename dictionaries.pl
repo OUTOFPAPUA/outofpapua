@@ -5639,7 +5639,7 @@ our $dict = {
       [0, 'headword'],
       [1, 'ph'],
       [2, 'ps'],
-      [3, 'd_Eng'],
+      [3, 'definition', 'eng'],
       [4, 'gloss', 'eng'],
       [[5 .. 6], 'example', ['eng']],
     ],
