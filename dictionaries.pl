@@ -2802,7 +2802,7 @@ our $dict = {
       [2, 'mr'],
       [3, 'cf'],
       [4, 'ps'],
-      [5, 'gloss', 'nld']
+      [5, 'gloss', 'nld'],
       [6, 'gloss', 'eng'],
       [7, 'gloss', 'ind'],
       [8, 'nt'],
