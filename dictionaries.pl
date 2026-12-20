@@ -5374,7 +5374,7 @@ our $dict = {
     ],
   },
   'Jore & Alemán (2002c)' => {
-    lang_target => 'aub',
+    lang_target => 'aup',
     path => 'Southern_New_Guinea.xlsx',
     parser => 'Spreadsheet',
     sheet => '#3-Makayam-(JoreAlemán2002c)', 
