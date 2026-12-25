@@ -1,18 +1,16 @@
 <script>
+  import 'leaflet.fullscreen';
+  import 'leaflet.fullscreen/Control.FullScreen.css';
+  import 'leaflet/dist/leaflet.css';
+  import L from 'leaflet';
   import baseMaps from '$lib/basemaps.json';
   import hexAlpha from 'hex-alpha';
+  import tooltipLayout from '$lib/tooltip_layout';
   import { escapeHtml as escape, formatReflexIpa, truncateGloss } from '$lib/util';
   import { getBounds } from '$lib/leaflet';
   import { getContext, onDestroy, onMount } from 'svelte';
   import { maxZoom } from '$lib/preferences';
   import { yiq } from 'yiq';
-
-  import L from 'leaflet';
-  import tooltipLayout from 'leaflet-tooltip-layout';
-
-  import 'leaflet.fullscreen';
-  import 'leaflet.fullscreen/Control.FullScreen.css';
-  import 'leaflet/dist/leaflet.css';
 
   const maxGlossLength = 25;
 
@@ -50,9 +48,10 @@
   let layer;
 
   $: if (map && baseMap) {
+    const selectedBaseMap = baseMaps[baseMap] ?? baseMaps['esri-gray-canvas'];
     layer?.remove();
-    layer = L.tileLayer(baseMaps[baseMap].url, {
-      attribution: baseMaps[baseMap].attribution,
+    layer = L.tileLayer(selectedBaseMap.url, {
+      attribution: selectedBaseMap.attribution,
     }).addTo(map);
   }
 
@@ -80,21 +79,19 @@
 
   onDestroy(() => {
     if (map) {
+      tooltipLayout.destroy();
       map.remove();
-      tooltipLayout.setMarkers([]);
     }
   });
 
   function initializeMap() {
     initializeMarkers();
-    if (markerType === 'point-label') {
-      tooltipLayout.initialize(map, (ply) => {
-        ply.setStyle({
-          color: '#999',
-          weight: 2,
-        });
+    tooltipLayout.initialize(map, (ply) => {
+      ply.setStyle({
+        color: '#999',
+        weight: 2,
       });
-    }
+    });
   }
 
   function initializeMarkers() {
@@ -114,7 +111,11 @@
   function updateMarkers() {
     if (map) {
       initializeMarkers();
-      tooltipLayout.redrawLines();
+      if (markerType === 'point-label') {
+        tooltipLayout.redrawLines();
+      } else {
+        tooltipLayout.removeAllPolyline(map);
+      }
     }
   }
 
